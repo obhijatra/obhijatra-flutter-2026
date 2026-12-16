@@ -1,3 +1,23 @@
+> [!IMPORTANT]
+> **This repository is archived (read-only) and no longer maintained. Do not use it for real data.**
+>
+> It holds an early prototype of Obhijatra: Flutter field and manager apps and a Go server built on PocketBase, written between 4 and 6 November 2026. It never had a release, was never audited by an outside security firm, and will receive no security fixes.
+>
+> **The licence of this code does not change.** Everything published here stays available under the GNU AGPL-3.0, with the App Store permission in `LICENSE-EXCEPTIONS.md`, as before. You may keep using, studying, changing and sharing it under those terms.
+>
+> **What has changed**
+> - Obhijatra is being rebuilt as a different program: a native Android app (Kotlin, with the JavaRosa form engine) and a new Go server, at https://github.com/obhijatra/obhijatra. It does not continue this repository's history.
+> - The new project is **source-available, not open source**. It is published under the PolyForm Noncommercial License 1.0.0, and businesses need a separate paid licence. This differs from what this README and `GOVERNANCE.md` said ("free, open-source software"; "there will be no proprietary commercial licence").
+> - The drafts in `GOVERNANCE.md`, `OWNERSHIP.md`, `TRADEMARK.md`, `SECURITY.md` and `CONTRIBUTING.md` (the Fiduciary Licence Agreement, steering group, deputy maintainer, The Commons Conservancy and the six-module release plan with its dates) were never put into effect and are withdrawn. No outside code contribution was ever accepted, and no contributor agreement was ever signed.
+> - The maintainer's GitHub account is **@GRU953**. "GRU-953", written in some files here, is a typo and is not our account.
+> - **Name:** "Obhijatra" now refers to the new project. If you build on this code, please give your version a different name. No trademark is registered.
+>
+> **Security:** this code is not maintained. To report a problem that may also affect the new project, use private vulnerability reporting at https://github.com/obhijatra/obhijatra/security.
+>
+> **Old links:** github.com/obhijatra/obhijatra now belongs to the new project. To keep following this code, run `git remote set-url origin https://github.com/obhijatra/obhijatra-flutter-2026.git` in your copy.
+>
+> Copyright Aninda Studio (GRU953). Archived on 16 December 2026.
+
 # Obhijatra
 
 Obhijatra is free, open-source software that helps non-governmental organisations (NGOs) collect survey data, manage cases, run training, and report to donors. Each organisation runs its own server, so its data stays under its own control. Personal data is meant to be readable only by the organisation itself.
